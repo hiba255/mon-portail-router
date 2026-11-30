@@ -1,7 +1,6 @@
-# Séance 7 (Consolidée) -- Starter Étudiant : React Router SPA & Axios / Express
 
-## Démarrage rapide (2 terminaux)
 
+## Démarrage
 1. Installer les dépendances une seule fois :
    ```bash
    npm install
@@ -15,7 +14,7 @@
    npm run dev
    ```
 
-## Travail à réaliser pas-à-pas
+
 
 ### Volet 1 : Navigation Multi-Pages avec React Router
 - **Étape 1 (`src/main.jsx`) :** Importer `BrowserRouter` et envelopper `<App />`.
